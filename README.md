@@ -1,56 +1,41 @@
- # Hi, I'm Ringga Budi Utama 👋
-**Student Informatics Engginering International Class Politeknik Negeri Malang**
+# Praktikum Dasar Pemrograman
 
-<div align="center">
-  <img src="https://github.com/ringgabudiutama/RINGGA-BUDI-UTAMA/blob/main/Ringga.jpg?raw=true"
-       width="170"
-       style="border-radius: 50%;
-              border: 2px solid #333;
-              box-shadow: 0 0 12px rgba(0,0,0,0.25);
-              margin-top: 10px;
-              margin-bottom: 15px;"
-       alt="Ringga Budi Utama">
-</div>
+Kumpulan jobsheet Java semester 1, tempat saya mulai belajar pemrograman.
 
+| | |
+| --- | --- |
+| **Kuliah** | Dasar Pemrograman, D-IV Teknik Informatika, Politeknik Negeri Malang |
+| **Teknologi** | Java |
 
+## Daftar materi
 
+| Folder | Materi |
+| --- | --- |
+| [EXERCISE 1 DASAR PEMOGRAMAN](EXERCISE%201%20DASAR%20PEMOGRAMAN) | Pseudocode dan flowchart |
+| [JOBSHEET3](JOBSHEET3) | Variabel, operator, dan perhitungan |
+| [jobsheet5](jobsheet5) | Pemilihan (if dan switch) |
+| [JOBSHEET6](JOBSHEET6) | Pemilihan, studi kasus kelulusan |
+| [JOBSHEET7](JOBSHEET7) | Perulangan |
+| [JOBSHEET8](JOBSHEET8) | Perulangan bersarang |
+| [JOBSHEET9](JOBSHEET9) | Array satu dimensi |
+| [JOBSHEET10](JOBSHEET10) | Array dua dimensi |
+| [JOBSHEET11](JOBSHEET11) | Fungsi rekursif |
+| [JOBSHEET12](JOBSHEET12) | Fungsi |
+| [CASE STUDY](CASE%20STUDY) | Sistem pendaftaran beasiswa |
+| [UTS](UTS) | Ujian tengah semester |
+| [UAS](UAS) | Kuis 2 |
 
+## Menjalankan
 
-## 🧠 About Me
-💬 I love building backend systems using **Java & Spring Boot**  
-🎯 Focused on writing clean, scalable code  
-🌱 Currently learning **Docker & Microservices**
+Butuh JDK. Contoh:
 
+```bash
+cd "CASE STUDY"
+javac Scholarship.java
+java Scholarship
+```
 
-![Java Badge](https://img.shields.io/badge/Language-Java-007396?logo=java&logoColor=white&style=for-the-badge)
-![Maven](https://img.shields.io/badge/Build-Maven-C71A36?logo=apache-maven&logoColor=white&style=for-the-badge)
-![Spring Boot](https://img.shields.io/badge/Framework-SpringBoot-6DB33F?logo=spring&logoColor=white&style=for-the-badge)
-![Database](https://img.shields.io/badge/DB-PostgreSQL-316192?logo=postgresql&logoColor=white&style=for-the-badge)
-![IDE](https://img.shields.io/badge/IDE-IntelliJ-000000?logo=intellijidea&logoColor=white&style=for-the-badge)
-![Tests](https://img.shields.io/badge/Testing-JUnit-25A162?logo=junit5&logoColor=white&style=for-the-badge)
+## Pembuat
 
----
-
-## 🔧 Tech Stack (highlight: Java)
-<!-- Primary tech badges -->
-![Java](https://img.shields.io/badge/Java-17-007396?logo=java&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-Boot-6DB33F?logo=spring&logoColor=white)
-
-
----
-
-## 🚀 Highlight Projects
-https://github.com/ringgabudiutama/RINGGA-BUDI-UTAMA
-
----
-
-
-## 📫 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/ringgabudiutama)
-
----
-
-
----
-
-
+Ringga Budi Utama, mahasiswa D-IV Teknik Informatika Politeknik Negeri Malang.
+[Portofolio](https://ringgabudiutama.vercel.app) | [LinkedIn](https://www.linkedin.com/in/ringgabudiutama) | [Email](mailto:ringgabudiutama819@gmail.com)
